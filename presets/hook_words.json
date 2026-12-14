@@ -1,0 +1,28 @@
+{
+  "_doc": "Word lists for hook scoring and keyword detection. Matching is on the normalised word. 'weights' sets the score per feature; problem_first multiplies 'problem' by problem_first_boost.",
+  "weights": {"question": 2.0, "second_person": 1.5, "number": 1.5, "contrast": 1.0, "problem": 1.0, "length_ok": 1.0, "length_bad": -1.5, "first_sentence": 1.0, "problem_first_boost": 2.5},
+  "en": {
+    "question": ["what", "why", "how", "when", "where", "who", "which", "do", "does", "did", "is", "are", "can", "should", "would"],
+    "second_person": ["you", "your", "you're", "yours", "yourself", "you've", "you'll"],
+    "contrast": ["but", "not", "never", "no", "don't", "stop", "wrong", "instead", "actually", "nobody", "nothing", "without", "mistake", "isn't", "can't", "won't"],
+    "problem": ["problem", "struggle", "struggling", "fail", "failing", "waste", "wasting", "lose", "losing", "broke", "stuck", "hard", "pain", "tired", "expensive", "wrong", "mistake", "worst", "hate"],
+    "numbers": ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "first", "second", "third", "hundred", "thousand", "million", "double", "half"],
+    "stopwords": ["the", "a", "an", "and", "or", "of", "to", "in", "on", "at", "for", "is", "it", "this", "that", "with", "be", "are", "was", "i", "you", "my", "your", "we", "they", "he", "she", "do", "so", "but", "just", "here", "there", "some", "every", "their", "them"]
+  },
+  "tr": {
+    "question": ["ne", "neden", "niye", "nasıl", "ne zaman", "nerede", "kim", "hangi", "mi", "mı", "mu", "mü", "misin", "musun"],
+    "second_person": ["sen", "sana", "seni", "senin", "siz", "size", "sizin", "bilmiyorsun", "yapıyorsun", "biliyor musun", "istiyorsun"],
+    "contrast": ["ama", "fakat", "değil", "asla", "hiç", "yok", "hayır", "yanlış", "aksine", "rağmen", "yapma", "bilmiyorsun", "alamıyor"],
+    "problem": ["sorun", "problem", "zor", "para", "harcıyor", "kaybediyor", "kayıp", "yorgun", "pahalı", "hata", "yanlış", "alamıyor", "yaramıyor", "işe yaramıyor", "sıkıntı"],
+    "numbers": ["iki", "üç", "dört", "beş", "altı", "yedi", "sekiz", "dokuz", "on", "yüz", "bin", "milyon", "ilk", "ikinci", "üçüncü"],
+    "stopwords": ["ve", "bir", "bu", "şu", "o", "da", "de", "ki", "ile", "için", "ben", "sen", "biz", "ama", "çok", "gibi", "mi", "mı", "en", "ne"]
+  },
+  "de": {
+    "question": ["was", "warum", "wieso", "weshalb", "wie", "wann", "wo", "wer", "welche", "welcher", "kannst", "willst", "weißt", "hast", "bist"],
+    "second_person": ["du", "dir", "dich", "dein", "deine", "deinen", "deinem", "ihr", "euch", "euer", "sie", "ihnen", "probier"],
+    "contrast": ["aber", "nicht", "nie", "niemals", "kein", "keine", "nein", "falsch", "stattdessen", "trotzdem", "ohne", "doch", "fehler"],
+    "problem": ["problem", "schwer", "stress", "müde", "teuer", "fehler", "falsch", "verlierst", "verschwendest", "scheitern", "kaputt", "hasse", "nervt"],
+    "numbers": ["eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun", "zehn", "hundert", "tausend", "million", "erste", "erstens", "zweitens", "drittens", "doppelt", "halb"],
+    "stopwords": ["der", "die", "das", "den", "dem", "des", "ein", "eine", "einen", "einem", "und", "oder", "ich", "du", "mir", "mich", "zu", "zur", "am", "im", "in", "an", "auf", "ist", "für", "mit", "von", "so", "es", "über", "heute", "meinen", "meine"]
+  }
+}

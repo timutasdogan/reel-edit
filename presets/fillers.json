@@ -1,0 +1,15 @@
+{
+  "_doc": "Tier 'always' = pure hesitation sounds, always cut. Tier 'context' = words that are fillers only sometimes; cut only when isolated by pauses on both sides. Matching is on the normalised word (lowercase, punctuation stripped). Multi-word entries match consecutive words.",
+  "en": {
+    "always": ["um", "umm", "ummm", "uh", "uhh", "uhm", "er", "erm", "ah", "ahh", "hmm", "mm", "mhm"],
+    "context": ["like", "so", "basically", "actually", "literally", "right", "okay", "ok", "well", "you know", "i mean", "kind of", "sort of"]
+  },
+  "tr": {
+    "always": ["ııı", "ıı", "ııh", "eee", "ee", "eh", "ehh", "ıh", "hmm", "mm", "aaa", "ah"],
+    "context": ["yani", "şey", "işte", "hani", "falan", "aslında", "tamam", "şimdi", "bak", "ee yani"]
+  },
+  "de": {
+    "always": ["äh", "ähm", "ääh", "äähm", "öh", "öhm", "hm", "hmm", "mhm", "ehm", "em"],
+    "context": ["also", "halt", "eben", "quasi", "sozusagen", "irgendwie", "ja", "na ja", "naja", "gell", "ne", "genau"]
+  }
+}
